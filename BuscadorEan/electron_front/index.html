@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscador de EANs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Buscador de EANs</h1>
+      <div class="subtitle">Selecione o arquivo e as fontes para iniciar a busca</div>
+    </header>
+
+    <div class="card">
+      <!-- Entrada -->
+      <div class="row">
+        <label for="inputPath">Arquivo de entrada (Excel com EANs):</label>
+        <input type="text" id="inputPath" readonly>
+        <button id="btnInput">Selecionar</button>
+      </div>
+
+      <!-- Saída -->
+      <div class="row">
+        <label for="outputPath">Arquivo de saída:</label>
+        <input type="text" id="outputPath" readonly>
+        <button id="btnOutput">Selecionar</button>
+      </div>
+
+      <!-- Seleção de fontes -->
+      <div class="row">
+        <label>Selecione as fontes:</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" class="chkFonte" value="barcodelookup" checked> BarcodeLookup</label>
+          <label><input type="checkbox" class="chkFonte" value="cosmos" checked> Cosmos</label>
+          <label><input type="checkbox" class="chkFonte" value="amazon" checked> Amazon</label>
+          <label><input type="checkbox" class="chkFonte" value="belezanaweb" checked> Beleza na Web</label>
+          <label><input type="checkbox" class="chkFonte" value="epoca" checked> Época Cosméticos</label>
+          <label><input type="checkbox" class="chkFonte" value="shopping" checked> Shopping dos Cosméticos</label>
+          <label><input type="checkbox" class="chkFonte" value="americanas" checked> Americanas</label>
+        </div>
+      </div>
+
+      <!-- Botões -->
+      <div class="row">
+        <button id="btnStart" class="primary">Iniciar</button>
+        <button id="btnCancel">Cancelar</button>
+      </div>
+
+      <!-- Barra de progresso -->
+      <div class="progress-wrap">
+        <div class="progress">
+          <div id="progressFill"></div>
+        </div>
+        <div id="progressText">0%</div>
+      </div>
+
+      <!-- Status -->
+      <div class="row">
+        <label>Status:</label>
+        <span id="status">Aguardando...</span>
+      </div>
+
+      <!-- Log -->
+      <div class="row">
+        <label>Log:</label>
+        <div id="logOutput" class="logs"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

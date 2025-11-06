@@ -1,0 +1,18 @@
+/* styles.css */
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:#f3f6fb; margin:0; }
+.app { max-width: 900px; margin: 28px auto; padding: 18px; }
+header h1 { margin: 0; font-size: 24px; }
+.subtitle { color:#666; margin-top:6px; margin-bottom:18px; }
+
+.card { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 6px 20px rgba(30,40,60,0.06); }
+.row { display:flex; gap:8px; align-items:center; margin-bottom:12px; }
+.row.small { align-items:center; }
+input[readonly] { flex:1; padding: 10px; border-radius:8px; border:1px solid #e1e6ef; }
+button { padding:8px 12px; border-radius:8px; border:none; cursor:pointer; }
+button.primary { background:#2b6ef6; color:#fff; box-shadow: 0 4px 12px rgba(43,110,246,0.18); }
+.checkbox-group { display:flex; flex-wrap:wrap; gap:15px; margin-top:5px; }
+.progress-wrap { margin-top:10px; width:100%; }
+.progress { width:100%; height:12px; background:#eef3ff; border-radius:8px; overflow:hidden; }
+.progress > div { height:100%; width:0%; transition: width 300ms ease; background: linear-gradient(90deg,#6b8cff,#4b6ef6); }
+#progressText { margin-top:8px; color:#333; font-size:13px; }
+.logs { margin-top:14px; background:#0f1724; color:#cfe8ff; padding:10px; border-radius:8px; height:200px; overflow:auto; font-family: monospace; font-size:12px; }

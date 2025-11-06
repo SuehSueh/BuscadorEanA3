@@ -1,0 +1,23 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.pegaean.app
+productName: Buscador EAN
+files:
+  - filter:
+      - dist_frontend/**/*
+      - main.js
+      - preload.js
+      - index.html
+      - renderer.js
+      - styles.css
+extraResources:
+  - from: C:/Users/Usuario/Documents/Trabalhos/VsCode/BuscadorEan/python_backend/dist/
+    to: backend
+    filter:
+      - backend.exe
+      - '*.xlsx'
+win:
+  target: nsis
+  icon: icon.ico
+electronVersion: 25.9.8

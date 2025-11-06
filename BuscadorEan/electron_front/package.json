@@ -1,0 +1,36 @@
+{
+  "name": "eans-electron",
+  "version": "0.1.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^25.9.8",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.pegaean.app",
+    "productName": "Buscador EAN",
+    "files": [
+      "dist_frontend/**/*",
+      "main.js",
+      "preload.js",
+      "index.html",
+      "renderer.js",
+      "styles.css"
+    ],
+    "extraResources": [
+      {
+        "from": "C:/Users/Usuario/Documents/Trabalhos/VsCode/BuscadorEan/python_backend/dist/",
+        "to": "backend",
+        "filter": ["backend.exe", "*.xlsx"]
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico"
+    }
+  }
+}

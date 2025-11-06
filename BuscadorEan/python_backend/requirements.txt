@@ -1,0 +1,9 @@
+pandas
+openpyxl
+tqdm
+selenium
+undetected-chromedriver
+
+# Nota importante (Chrome / chromedriver): undetected-chromedriver tende a baixar 
+#um driver automaticamente e usa o Chrome instalado no sistema. Para garantia, o usuário destino deve ter o 
+#Google Chrome/Chromium instalado, ou você pode embutir um binário do Chromium (complicado). Vou detalhar bundling mais abaixo. #
