@@ -20,7 +20,14 @@ function getSelectedSources() {
   });
   return selected;
 }
-
+function myFunction() {
+  var x = document.getElementById("checkbox-group");
+  if (getComputedStyle(x).display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
 // Seleção do arquivo de entrada
 btnInput.addEventListener('click', async () => {
   const file = await window.api.selectInput();
@@ -88,3 +95,7 @@ window.api.onBackendError((msg) => {
   logOutput.textContent += 'ERRO: ' + msg + '\n';
   logOutput.scrollTop = logOutput.scrollHeight;
 });
+window.myFunction = function () {
+  var x = document.getElementById("checkbox-group");
+  x.classList.toggle("show");
+};

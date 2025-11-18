@@ -13,6 +13,16 @@ function createWindow() {
       preload: path.join(__dirname, 'preload.js'),
     },
   });
+  
+  /*function myFunction() {
+  var x = document.getElementById("checkbox-group");
+  if (getComputedStyle(x).display === "none") {
+    x.style.display = "flex";
+  } else {
+    x.style.display = "none";
+  }
+}*/
+
 
   mainWindow.loadFile(path.join(__dirname, 'index.html'));
 
